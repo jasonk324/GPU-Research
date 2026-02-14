@@ -3,6 +3,7 @@
 ---  
 
 **Project Type**: Personal Exploration Project
+
 **Author**: Jason Khuu  
 
 ---
